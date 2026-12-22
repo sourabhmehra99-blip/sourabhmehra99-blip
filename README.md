@@ -32,9 +32,7 @@
 
 ## 🎖️ My Developer Badges
 
- <img src=![Uploading Glossy Python Hexagon Badge.png…]()
- alt="Skills">
-</p>
+ <img src="C:\Users\soura\OneDrive\Documents\Downloads\Glossy Python Hexagon Badge.png" width="150" alt="Python Badge">
 
 ---
 ## 🔥 Contribution Streak
