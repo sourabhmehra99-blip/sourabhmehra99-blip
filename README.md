@@ -32,7 +32,8 @@
 
 ## 🎖️ My Developer Badges
 
-[![Holopin Badges])](https://chatgpt.com/s/m_6b2a3022cab481919a803893e14ab92a)
+ <img src=https://chatgpt.com/s/m_6b2a3022cab481919a803893e14ab92a alt="Skills">
+</p>
 
 ---
 ## 🔥 Contribution Streak
