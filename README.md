@@ -30,6 +30,9 @@
   <img src="https://skillicons.dev/icons?i=python,c,git,github,vscode" alt="Skills">
 </p>
 
+## 🎖️ My Developer Badges
+
+[![Holopin Badges](https://holopin.me/sourabhmehra99-blip)](https://holopin.io/@sourabhmehra99-blip)
 
 ---
 ## 🔥 Contribution Streak
