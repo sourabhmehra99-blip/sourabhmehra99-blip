@@ -32,7 +32,7 @@
 
 ## 🎖️ My Developer Badges
 
-[![Holopin Badges](https://holopin.me/sourabhmehra99-blip)](https://holopin.io/@sourabhmehra99-blip)
+[![Holopin Badges])](https://chatgpt.com/s/m_6b2a3022cab481919a803893e14ab92a)
 
 ---
 ## 🔥 Contribution Streak
