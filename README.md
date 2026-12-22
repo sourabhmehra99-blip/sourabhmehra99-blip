@@ -32,7 +32,8 @@
 
 ## 🎖️ My Developer Badges
 
- <img src=https://chatgpt.com/s/m_6b2a3022cab481919a803893e14ab92a alt="Skills">
+ <img src=![Uploading Glossy Python Hexagon Badge.png…]()
+ alt="Skills">
 </p>
 
 ---
