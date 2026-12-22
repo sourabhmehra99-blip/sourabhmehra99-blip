@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hi, I'm Sourabh Mehra</h1>
+<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/59628a16-edd6-4545-839a-d7f025a03c21" /><h1 align="center">👋 Hi, I'm Sourabh Mehra</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00A8FF&center=true&vCenter=true&width=650&lines=Python+Developer+%F0%9F%90%8D;C+Programmer+%E2%9A%99%EF%B8%8F;Student+%F0%9F%8E%93;Always+Learning+%F0%9F%9A%80" alt="Typing SVG">
@@ -32,7 +32,7 @@
 
 ## 🎖️ My Developer Badges
 
- <img src="C:\Users\soura\OneDrive\Documents\Downloads\Glossy Python Hexagon Badge.png" width="150" alt="Python Badge">
+ <img src="https://www.kaggle.com/certification/badges/sourabhmehra2304/30" width="150" alt="Python Badge">
 
 ---
 ## 🔥 Contribution Streak
