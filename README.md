@@ -32,7 +32,7 @@
 
 ## 🎖️ My Developer Badges
 
- <img src="https://www.kaggle.com/certification/badges/sourabhmehra2304/30" width="150" alt="Python Badge">
+ <img src="python-badge.png" width="150" alt="Python Badge">
 
 ---
 ## 🔥 Contribution Streak
