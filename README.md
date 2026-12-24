@@ -32,7 +32,7 @@
 
 ## 🎖️ My Developer Badges
 
- <img src="<img width="40" height="40" alt="7a17e512-e82a-44fc-94a3-2492646295a7" src="https://github.com/user-attachments/assets/ce35dbce-4439-405c-b5fa-283e418cd5ee" />
+ <img src="https://github.com/user-attachments/assets/ce35dbce-4439-405c-b5fa-283e418cd5ee" width="60" height="60" alt="Open Ai badge"/>
 
 
 ---
