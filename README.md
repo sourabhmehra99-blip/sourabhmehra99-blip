@@ -32,7 +32,8 @@
 
 ## 🎖️ My Developer Badges
 
- <img src="python-badge.png" width="150" alt="Python Badge">
+ <img src="<img width="400" height="400" alt="7a17e512-e82a-44fc-94a3-2492646295a7" src="https://github.com/user-attachments/assets/ce35dbce-4439-405c-b5fa-283e418cd5ee" />
+" width="150" alt="Open Ai Badge">
 
 ---
 ## 🔥 Contribution Streak
