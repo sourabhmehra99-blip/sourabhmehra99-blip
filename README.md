@@ -33,6 +33,7 @@
 ## 🎖️ My Developer Badges
 
  <img src="https://github.com/user-attachments/assets/ce35dbce-4439-405c-b5fa-283e418cd5ee" width="60" height="60" alt="Open Ai badge"/>
+ <img src="https://github.com/user-attachments/assets/a1b05ea9-42fe-444c-bd1f-669b754ec952" width="60" height="60" alt="Python Kaggle Badge" />
 
 
 ---
