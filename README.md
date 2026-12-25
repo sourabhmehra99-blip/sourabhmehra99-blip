@@ -32,13 +32,11 @@
 </p>
 
 ## 🎖️ My Developer Badges
-
+<p align="center">
  <img src="https://github.com/user-attachments/assets/ce35dbce-4439-405c-b5fa-283e418cd5ee" width="60" height="60" alt="Open Ai badge"/>
  <img src="https://github.com/user-attachments/assets/a1b05ea9-42fe-444c-bd1f-669b754ec952" width="60" height="60" alt="Python Kaggle Badge" />
-
-<img width="60" height="60" alt="Kaggle Community Member" src="https://github.com/user-attachments/assets/78ab7672-2e19-4ab7-a4e4-540e938b07ab" />
-<img width="56" height="56" alt="image" src="https://github.com/user-attachments/assets/eeb12bd1-be39-41ba-ae0f-e2157cec54e7" />
-
+ <img width="56" height="56" alt="image" src="https://github.com/user-attachments/assets/eeb12bd1-be39-41ba-ae0f-e2157cec54e7" />
+</p>
 ---
 ## 🔥 Contribution Streak
 
