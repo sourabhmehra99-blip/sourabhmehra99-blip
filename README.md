@@ -1,3 +1,4 @@
+<img width="4800" height="2960" alt="Kaggle Community Member" src="https://github.com/user-attachments/assets/03244c6e-4610-45d7-bf34-771a1a9193f4" />
 <h1 align="center">👋 Hi, I'm Sourabh Mehra</h1>
 
 <p align="center">
@@ -35,6 +36,7 @@
  <img src="https://github.com/user-attachments/assets/ce35dbce-4439-405c-b5fa-283e418cd5ee" width="60" height="60" alt="Open Ai badge"/>
  <img src="https://github.com/user-attachments/assets/a1b05ea9-42fe-444c-bd1f-669b754ec952" width="60" height="60" alt="Python Kaggle Badge" />
 
+<img width="60" height="60" alt="Kaggle Community Member" src="https://github.com/user-attachments/assets/78ab7672-2e19-4ab7-a4e4-540e938b07ab" />
 
 ---
 ## 🔥 Contribution Streak
